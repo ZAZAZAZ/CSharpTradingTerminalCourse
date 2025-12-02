@@ -1,0 +1,14 @@
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\bin\Debug\net8.0\Lesson3_ControleFlow.exe
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\bin\Debug\net8.0\Lesson3_ControleFlow.deps.json
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\bin\Debug\net8.0\Lesson3_ControleFlow.runtimeconfig.json
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\bin\Debug\net8.0\Lesson3_ControleFlow.dll
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\bin\Debug\net8.0\Lesson3_ControleFlow.pdb
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.AssemblyInfoInputs.cache
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.AssemblyInfo.cs
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.csproj.CoreCompileInputs.cache
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.dll
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\refint\Lesson3_ControleFlow.dll
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.pdb
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\Lesson3_ControleFlow.genruntimeconfig.cache
+C:\Users\WELBUL\Desktop\C_Sharp_Learn\Lesson3_ControleFlow\obj\Debug\net8.0\ref\Lesson3_ControleFlow.dll
